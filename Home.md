@@ -7,6 +7,8 @@ Welcome to the d26aws wiki!
 - Bedrock
   - Flow
     - https://www.youtube.com/watch?v=h9cyC6eQnBo&t=20s
+  - Knowledge-Base
+    - https://www.youtube.com/watch?v=2Wd6Ig0mDe4
   - AgentCore
   - [bedrock-api-cross-account-access](https://repost.aws/knowledge-center/bedrock-api-cross-account-access)[bedrock-api-cross-account-access](https://repost.aws/knowledge-center/bedrock-api-cross-account-access) - [multiple-accounts](https://www.youtube.com/watch?v=K_mNRugJZmE)
   - 
