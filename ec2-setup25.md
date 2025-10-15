@@ -19,6 +19,9 @@ Host github.com
 ```
   - git config --global user.name "Your Name"
   - git config --global user.email "your.email@example.com"
+
+- Django
+  - https://djangopackages.org/grids/g/file-managers/
 - FastAPI
   - https://github.com/marciovrl/fastapi
 - Port Number
