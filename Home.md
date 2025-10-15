@@ -27,4 +27,5 @@ https://github.com/aws-samples/amazon-nova-samples
 
 ### 2025-10-15
 
+- [researcher-edchi](https://www.edchi.net/)
 - [quick](https://aws.amazon.com/blogs/machine-learning/enhance-agentic-workflows-with-enterprise-search-using-kore-ai-and-amazon-q-business/)
