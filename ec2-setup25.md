@@ -10,6 +10,8 @@
 - Git
   - sudo dnf install git
   - ssh-keygen -t ed25519
+  - git config --global user.name "Your Name"
+  - git config --global user.email "your.email@example.com"
   - ~/.ssh/
   - ~/.ssh/config
 ```
@@ -17,8 +19,6 @@ Host github.com
      User git     
      IdentityFile ~/.ssh/id_ed25519_ones251015
 ```
-  - git config --global user.name "Your Name"
-  - git config --global user.email "your.email@example.com"
 - Jupyter
   - conda create --name
   - conda 
@@ -26,6 +26,8 @@ Host github.com
   - jupyter lab --ip 0.0.0.0 --port 8888
   - jupyter server list
   -  
+- Docker
+
 - Django
   - https://djangopackages.org/grids/g/file-managers/
 - FastAPI
