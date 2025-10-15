@@ -28,8 +28,11 @@ Host github.com
   - jupyter server list
   -  
 - Docker
-  - sudo dnf config-manager --add-repo https://download.docker.com/linux/rhel/docker-ce.repo
-  - sudo dnf install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin -y
+  - sudo dnf install -y docker
+  - https://stackoverflow.com/questions/70358656/rhel8-fedora-yum-dnf-causes-cannot-download-repodata-repomd-xml-for-docker-ce
+    - sudo dnf config-manager --add-repo https://download.docker.com/linux/rhel/docker-ce.repo
+    - sudo dnf install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin -y
+    - 
 - Django
   - https://djangopackages.org/grids/g/file-managers/
 - FastAPI
