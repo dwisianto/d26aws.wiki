@@ -27,6 +27,11 @@ https://github.com/aws-samples/amazon-nova-samples
 
 ### 2025-10-15
 
+- [quick](https://aws.amazon.com/blogs/machine-learning/enhance-agentic-workflows-with-enterprise-search-using-kore-ai-and-amazon-q-business/)
+
+## Researchers
+
+- [axz](﻿﻿github.com/amyxzhang/)
 - [researcher-edchi](https://www.edchi.net/) - [yt](https://www.youtube.com/watch?v=b78mvG40yis)
 ```
 On the topic of personalized agents and recommendations, I recently gave a 10min lightning talk at UC Berkeley Agentic AI summit:
@@ -43,4 +48,3 @@ To illustrate the unified potential of System 1 and System 2, I showcased a work
 
 I concluded by defining the key ingredients for this "agentic future" as multi-step reasoning, agent workflows, synthetic data, and personalization. This merging of capabilities represents the next phase of AI development and the most significant future investment opportunity.
 ```
-- [quick](https://aws.amazon.com/blogs/machine-learning/enhance-agentic-workflows-with-enterprise-search-using-kore-ai-and-amazon-q-business/)
