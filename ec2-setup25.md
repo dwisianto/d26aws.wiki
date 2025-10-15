@@ -12,6 +12,11 @@
   - ssh-keygen -t ed25519
   - ~/.ssh/
   - ~/.ssh/config
+```
+Host github.com
+     User git     
+     IdentityFile ~/.ssh/id_ed25519_ones251015
+```
   - git config --global user.name "Your Name"
   - git config --global user.email "your.email@example.com"
 - FastAPI
