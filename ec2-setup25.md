@@ -19,7 +19,12 @@ Host github.com
 ```
   - git config --global user.name "Your Name"
   - git config --global user.email "your.email@example.com"
-
+- Jupyter
+  - conda create --name
+  - conda 
+  - conda activate jupyter-env
+  - jupyter lab --ip 0.0.0.0 --port 8888
+  -  
 - Django
   - https://djangopackages.org/grids/g/file-managers/
 - FastAPI
