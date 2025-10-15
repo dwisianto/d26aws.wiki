@@ -1,5 +1,8 @@
 
-# AWS
+- Mount Drives
+- Conda
+- Git
+- Port Number
 
 ## EC2
 
@@ -25,4 +28,11 @@ chown -R ec2-user:ec2-user /kode
 
 ```
  wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+```
+
+#### Condarc
+
+
+```
+~/.condarc
 ```
