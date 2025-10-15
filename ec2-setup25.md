@@ -2,6 +2,9 @@
 - Mount Drives
 - Conda
 - Git
+  - ssh-keygen -t ed25519
+  - ~/.ssh/
+  - ~/.ssh/config
 - Port Number
 
 ## EC2
