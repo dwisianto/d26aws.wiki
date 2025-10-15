@@ -1,6 +1,7 @@
 
 - OperatingSystem
   -  sudo dnf update -y
+  -  sudo dnf -y install dnf-plugins-core # This package provides utilities for managing DNF repositories.
 - VSCode
   - SSH
   - VSNote
@@ -27,7 +28,8 @@ Host github.com
   - jupyter server list
   -  
 - Docker
-
+  - sudo dnf config-manager --add-repo https://download.docker.com/linux/rhel/docker-ce.repo
+  - sudo dnf install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin -y
 - Django
   - https://djangopackages.org/grids/g/file-managers/
 - FastAPI
