@@ -29,6 +29,8 @@ Host github.com
   -  
 - Docker
   - sudo dnf install -y docker
+  - sudo systemctl enable docker
+  - sudo systemctl start docker
   - https://stackoverflow.com/questions/70358656/rhel8-fedora-yum-dnf-causes-cannot-download-repodata-repomd-xml-for-docker-ce
     - sudo dnf config-manager --add-repo https://download.docker.com/linux/rhel/docker-ce.repo
     - sudo dnf install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin -y
