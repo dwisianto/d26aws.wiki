@@ -25,3 +25,6 @@ https://github.com/aws-samples/anthropic-on-aws/tree/656bb2e262d8186e7f02dc1f156
 - amazon-nova-samples
 https://github.com/aws-samples/amazon-nova-samples
 
+### 2025-10-15
+
+- [quick](https://aws.amazon.com/blogs/machine-learning/enhance-agentic-workflows-with-enterprise-search-using-kore-ai-and-amazon-q-business/)
