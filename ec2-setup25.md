@@ -35,4 +35,6 @@ chown -R ec2-user:ec2-user /kode
 
 ```
 ~/.condarc
+conda config --set auto_update_conda False
+conda config --set auto_activate_base false
 ```
