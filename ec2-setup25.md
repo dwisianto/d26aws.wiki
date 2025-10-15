@@ -24,6 +24,7 @@ Host github.com
   - conda 
   - conda activate jupyter-env
   - jupyter lab --ip 0.0.0.0 --port 8888
+  - jupyter server list
   -  
 - Django
   - https://djangopackages.org/grids/g/file-managers/
