@@ -1,6 +1,10 @@
 
 - OperatingSystem
   -  sudo dnf update -y
+- VSCode
+  - SSH
+  - VSNote
+    - "  
 - Mount Drives
 - Conda
 - Git
@@ -8,7 +12,10 @@
   - ssh-keygen -t ed25519
   - ~/.ssh/
   - ~/.ssh/config
+- FastAPI
+  - https://github.com/marciovrl/fastapi
 - Port Number
+  - 
 
 ## EC2
 
