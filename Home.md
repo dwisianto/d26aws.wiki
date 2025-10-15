@@ -55,6 +55,20 @@ I concluded by defining the key ingredients for this "agentic future" as multi-s
 
 ### Mount Drives
 
+```
+    lsblk
+    sudo mkfs -t ext4 /dev/sdc  # Or ext4, depending on your preference
+    sudo mkdir /kode
+    sudo blkid /dev/sdc
+    # etc/fstab
+    UUID=<your_volume_UUID> /kode xfs defaults,nofail 0 0
+    sudo mount -a
+```
+
 ### MiniConda
 
+
+```
+
+```
 
