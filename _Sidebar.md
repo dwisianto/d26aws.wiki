@@ -1,13 +1,18 @@
 
 
-- Knowledge-Base
-- Embedding
-- Flow
+
+# EC2
+
+- miniconda
+
 
 # Bedrock
 
 - 10/14 [Embedding](https://www.youtube.com/watch?v=HaUe2AN210g) - [Embedding-gh](https://github.com/debnsuma/fcc-ai-engineering-aws)
 - 10/15 KnowledgeBase 
+- Knowledge-Base
+- Embedding
+- Flow
 
 # Agent
   - Strands
