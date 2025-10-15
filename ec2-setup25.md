@@ -1,7 +1,10 @@
 
+- OperatingSystem
+  -  sudo dnf update -y
 - Mount Drives
 - Conda
 - Git
+  - sudo dnf install git
   - ssh-keygen -t ed25519
   - ~/.ssh/
   - ~/.ssh/config
