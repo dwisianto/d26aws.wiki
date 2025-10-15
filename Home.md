@@ -49,31 +49,5 @@ To illustrate the unified potential of System 1 and System 2, I showcased a work
 I concluded by defining the key ingredients for this "agentic future" as multi-step reasoning, agent workflows, synthetic data, and personalization. This merging of capabilities represents the next phase of AI development and the most significant future investment opportunity.
 ```
 
-# AWS
 
-## EC2
-
-### Mount Drives
-
-```
-    lsblk
-    sudo mkfs -t ext4 /dev/sdc  # Or ext4, depending on your preference
-    sudo mkdir /kode
-    sudo blkid /dev/sdc
-    # etc/fstab
-    UUID=<your_volume_UUID> /kode xfs defaults,nofail 0 0
-    sudo mount -a
-```
-
-Change permissions 
-```
-chown -R ec2-user:ec2-user /kode
-```
-
-### MiniConda
-
-
-```
-
-```
 
