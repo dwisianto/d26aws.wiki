@@ -65,6 +65,11 @@ I concluded by defining the key ingredients for this "agentic future" as multi-s
     sudo mount -a
 ```
 
+Change permissions 
+```
+chown -R ec2-user:ec2-user /kode
+```
+
 ### MiniConda
 
 
