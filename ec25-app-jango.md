@@ -7,7 +7,9 @@
 
 ## References
 
-- https://hellosambhavi.com/simple-django-tip-1
+- sambhavipd
+  - https://hellosambhavi.com/django-htmx
+  - https://hellosambhavi.com/simple-django-tip-1
+  - https://github.com/SambhaviPD/hashnode-blog-code/
 - https://realpython.com/python-django-blog/
 - https://tomdekan.com/articles/vue-auth
-- https://hellosambhavi.com/django-htmx
