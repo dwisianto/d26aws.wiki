@@ -3,10 +3,9 @@
 
 # EC2
 
-- [ec2-setup25](ec2-setup25)
-- mount /kode
-- miniconda
- 
+- [ec2-setup25](ec2-setup25) - [ec25-app-jango](ec25-app-jango)
+- ec26-setup - ec26-app 
+
 
 
 # Bedrock
