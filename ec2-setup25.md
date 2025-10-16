@@ -4,8 +4,11 @@
   -  sudo dnf -y install dnf-plugins-core # This package provides utilities for managing DNF repositories.
 - VSCode
   - SSH
+  - Workspaces: /kode/k25/
+  ```
+  /kode/k25/
+  ```
   - VSNote
-    - "  
 - Mount Drives
 - Conda
   -  wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
