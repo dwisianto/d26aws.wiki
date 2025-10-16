@@ -12,7 +12,9 @@
 - OperatingSystem
   -  sudo dnf update -y
   -  sudo dnf -y install dnf-plugins-core # This package provides utilities for managing DNF repositories.
-- Mount Drives 
+
+# Mount Drives
+
   - Ext4 Format
   ```
     lsblk
@@ -27,13 +29,20 @@
   ```
   chown -R ec2-user:ec2-user /kode
   ```
-  - Home Directory
+
+## Home Directories
+
+
+- Home Directory
     - ~/.bashrc
     - ~/.bashrc.d/
     - ~/d
     - ~/db
     - ~/.ssh
     - ~/.aws/
+- VSCode
+- VSNotes
+-   "vsnotes.defaultNotePath": "~/.bash25/note25vsn",
 
 # Github
 
