@@ -13,6 +13,12 @@
   wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
   ```
   - /kode/k25/acd25
+    - ~/.condarc
+    ```
+    ~/.condarc
+    conda config --set auto_update_conda False
+    conda config --set auto_activate_base false
+    ```
 - Git
   - sudo dnf install git
   - ssh-keygen -t ed25519
