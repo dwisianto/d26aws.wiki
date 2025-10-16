@@ -20,6 +20,13 @@ Host github.com
      User git     
      IdentityFile ~/.ssh/id_ed25519_ones251015
 ```
+- aws cli
+  - aws configure
+  - ~/.aws/credentials
+  - ~/.aws/config
+  ```
+  one two three
+  ```
 - Jupyter
   - conda create --name
   - conda 
