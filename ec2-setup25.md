@@ -13,9 +13,9 @@
   - Ext4 Format
   ```
     lsblk
-    sudo mkfs -t ext4 /dev/sdc  # Or ext4, depending on your preference
+    sudo mkfs -t ext4 /dev/sdc  
     sudo mkdir /kode
-    sudo blkid /dev/sdc
+    sudo blkid /dev/sdc # get the UUID
     # etc/fstab
     UUID=<your_volume_UUID> /kode xfs defaults,nofail 0 0
     sudo mount -a
@@ -24,6 +24,13 @@
   ```
   chown -R ec2-user:ec2-user /kode
   ```
+  - Home Directory
+    - ~/.bashrc
+    - ~/.bashrc.d/
+    - ~/d
+    - ~/db
+    - ~/.ssh
+    - ~/.aws/
 - Conda
   -  wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
   ```
