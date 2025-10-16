@@ -1,4 +1,9 @@
 
+# Installation
+
+- Conda create an environment
+- Pip install requirements
+- 
 
 # References
 
