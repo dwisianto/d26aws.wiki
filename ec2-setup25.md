@@ -34,6 +34,36 @@
     - ~/db
     - ~/.ssh
     - ~/.aws/
+
+# Github
+
+  - sudo dnf install git
+  - ssh-keygen -t ed25519
+  - git config --global user.name "Your Name"
+  - git config --global user.email "your.email@example.com"
+  - ~/.ssh/
+  - ~/.ssh/config
+  ```
+  Host github.com
+     User git     
+     IdentityFile ~/.ssh/id_ed25519_mine
+  ```
+
+# AWS
+
+## aws cli
+  - aws configure
+  - ~/.aws/credentials
+  - ~/.aws/config
+  - ~/.aws/credentials_env
+  ```
+  export AWS_
+  export AWS_
+  export AWS_
+  ```
+
+# Pi
+
 - Conda
   -  Install in the /kode directory Miniconda3-latest-Linux-x86_64.sh
   ```
@@ -46,30 +76,10 @@
     conda config --set auto_update_conda False
     conda config --set auto_activate_base false
     ```
-- Git
-  - sudo dnf install git
-  - ssh-keygen -t ed25519
-  - git config --global user.name "Your Name"
-  - git config --global user.email "your.email@example.com"
-  - ~/.ssh/
-  - ~/.ssh/config
-  ```
-  Host github.com
-     User git     
-     IdentityFile ~/.ssh/id_ed25519_mine
-  ```
-- aws cli
-  - aws configure
-  - ~/.aws/credentials
-  - ~/.aws/config
-  - ~/.aws/credentials_env
-  ```
-  export AWS_
-  export AWS_
-  export AWS_
-  ```
 
-# Pi
+### Jupyter
+
+### Jupyter Setup
 
 - Jupyter
   - conda create --name
