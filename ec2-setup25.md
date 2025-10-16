@@ -9,7 +9,21 @@
   /kode/k25/
   ```
   - VSNote
-- Mount Drives
+- Mount Drives 
+  - Ext4 Format
+  ```
+    lsblk
+    sudo mkfs -t ext4 /dev/sdc  # Or ext4, depending on your preference
+    sudo mkdir /kode
+    sudo blkid /dev/sdc
+    # etc/fstab
+    UUID=<your_volume_UUID> /kode xfs defaults,nofail 0 0
+    sudo mount -a
+  ```
+  - Change permissions 
+  ```
+  chown -R ec2-user:ec2-user /kode
+  ```
 - Conda
   -  wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
   ```
@@ -65,35 +79,5 @@ Host github.com
 
 ## EC2
 
-### Mount Drives
+ 
 
-```
-    lsblk
-    sudo mkfs -t ext4 /dev/sdc  # Or ext4, depending on your preference
-    sudo mkdir /kode
-    sudo blkid /dev/sdc
-    # etc/fstab
-    UUID=<your_volume_UUID> /kode xfs defaults,nofail 0 0
-    sudo mount -a
-```
-
-Change permissions 
-```
-chown -R ec2-user:ec2-user /kode
-```
-
-
-### Conda
-
-```
- wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
-```
-
-#### Condarc
-
-
-```
-~/.condarc
-conda config --set auto_update_conda False
-conda config --set auto_activate_base false
-```
