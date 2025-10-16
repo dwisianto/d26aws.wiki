@@ -54,7 +54,7 @@
   - ~/.ssh/
   - ~/.ssh/config
   ```
-Host github.com
+  Host github.com
      User git     
      IdentityFile ~/.ssh/id_ed25519_mine
   ```
@@ -68,6 +68,9 @@ Host github.com
   export AWS_
   export AWS_
   ```
+
+# Pi
+
 - Jupyter
   - conda create --name
   - conda 
@@ -80,13 +83,20 @@ Host github.com
   jupyter lab --generate-config
   jupyter lab password
   ```
-- Docker
+
+
+# Docker
+
   - sudo dnf install -y docker
   - sudo systemctl enable docker
   - sudo systemctl start docker
-- Django
+
+# Apps
+
+## Django
   - https://djangopackages.org/grids/g/file-managers/
-- FastAPI
+
+## FastAPI
   - https://github.com/marciovrl/fastapi
  
 
