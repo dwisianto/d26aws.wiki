@@ -32,17 +32,20 @@
 
 ## Home Directories
 
-
-- Home Directory
-    - ~/.bashrc
-    - ~/.bashrc.d/
-    - ~/d
-    - ~/db
+Home Directories are listed below
     - ~/.ssh
     - ~/.aws/
+    - ~/.bashrc
+    - ~/.bashrc.d/
+    - ~/.bash25
+    - ~/.bash26
 - VSCode
-- VSNotes
--   "vsnotes.defaultNotePath": "~/.bash25/note25vsn",
+  - VSNotes
+    -   "vsnotes.defaultNotePath": "~/.bash25/note25vsn",
+- Shortcuts
+    - ~/d
+    - ~/db
+
 
 # Github
 
