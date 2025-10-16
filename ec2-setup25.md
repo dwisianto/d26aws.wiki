@@ -15,11 +15,11 @@
   - git config --global user.email "your.email@example.com"
   - ~/.ssh/
   - ~/.ssh/config
-  ```
+```
 Host github.com
      User git     
      IdentityFile ~/.ssh/id_ed25519_ones251015
-  ```
+```
 - aws cli
   - aws configure
   - ~/.aws/credentials
