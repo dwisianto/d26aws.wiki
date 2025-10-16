@@ -1,20 +1,23 @@
 
-- OperatingSystem
-  -  sudo dnf update -y
-  -  sudo dnf -y install dnf-plugins-core # This package provides utilities for managing DNF repositories.
 - VSCode
   - SSH
+  ```
+  ~/.ssh/config
+  ```
   - Workspaces: /kode/k25/
   ```
   /kode/k25/
   ```
   - VSNote
+- OperatingSystem
+  -  sudo dnf update -y
+  -  sudo dnf -y install dnf-plugins-core # This package provides utilities for managing DNF repositories.
 - Mount Drives 
   - Ext4 Format
   ```
     lsblk
     sudo mkfs -t ext4 /dev/sdc  
-    sudo mkdir /kode
+    sudo mkdir /kode # either 'work' or 'kode'
     sudo blkid /dev/sdc # get the UUID
     # etc/fstab
     UUID=<your_volume_UUID> /kode xfs defaults,nofail 0 0
@@ -32,7 +35,7 @@
     - ~/.ssh
     - ~/.aws/
 - Conda
-  -  wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+  -  Install in the /kode directory Miniconda3-latest-Linux-x86_64.sh
   ```
   wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
   ```
