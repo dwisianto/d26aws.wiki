@@ -17,7 +17,7 @@
   ```
     lsblk
     sudo mkfs -t ext4 /dev/sdc  
-    sudo mkdir /kode # either 'work' or 'kode'
+    sudo mkdir /kode # use either 'work' or 'kode'
     sudo blkid /dev/sdc # get the UUID
     # etc/fstab
     UUID=<your_volume_UUID> /kode xfs defaults,nofail 0 0
@@ -53,17 +53,20 @@
   - git config --global user.email "your.email@example.com"
   - ~/.ssh/
   - ~/.ssh/config
-```
+  ```
 Host github.com
      User git     
-     IdentityFile ~/.ssh/id_ed25519_ones251015
-```
+     IdentityFile ~/.ssh/id_ed25519_mine
+  ```
 - aws cli
   - aws configure
   - ~/.aws/credentials
   - ~/.aws/config
+  - ~/.aws/credentials_env
   ```
-  one two three
+  export AWS_
+  export AWS_
+  export AWS_
   ```
 - Jupyter
   - conda create --name
@@ -72,22 +75,18 @@ Host github.com
   - jupyter lab --ip 0.0.0.0 --port 8888
   - jupyter server list
   -  
+- Jupyter Password
+  ```
+  jupyter lab --generate-config
+  jupyter lab password
+  ```
 - Docker
   - sudo dnf install -y docker
   - sudo systemctl enable docker
   - sudo systemctl start docker
-  - https://stackoverflow.com/questions/70358656/rhel8-fedora-yum-dnf-causes-cannot-download-repodata-repomd-xml-for-docker-ce
-    - sudo dnf config-manager --add-repo https://download.docker.com/linux/rhel/docker-ce.repo
-    - sudo dnf install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin -y
-    - 
 - Django
   - https://djangopackages.org/grids/g/file-managers/
 - FastAPI
   - https://github.com/marciovrl/fastapi
-- Port Number
-  - 
-
-## EC2
-
  
 
