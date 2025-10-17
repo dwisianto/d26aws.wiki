@@ -1,17 +1,33 @@
 
-- VSCode
-  - SSH
+# Setup
+
+## Dot Aws
+  - ~/.aws25/ec2/east1/
+  - ~/.aws25/ec25/east1/ones251020
   ```
-  ~/.ssh/config
+  ec_ip=xx.xx.xx.xxx
+  ec_pem=yyy.pem
+  chmod 400 ${ec_pem}
+  ssh -i ${ec_pem} ec2-user@${ec_ip}
+  ```
+  - OperatingSystem
+    - sudo dnf update -y
+    - sudo dnf -y install dnf-plugins-core # This package provides utilities for managing DNF repositories.
+## VSCode
+  - SSH from a client home directory **~/.ssh/config**
+  ```
+  Host ones251020
+  HostName xx.xx.xx.xxx
+  User ec2-user
+  IdentityFile ~/.aws25/ones251015.pem
   ```
   - Workspaces: /kode/k25/
   ```
   /kode/k25/
   ```
   - VSNote
-- OperatingSystem
-  -  sudo dnf update -y
-  -  sudo dnf -y install dnf-plugins-core # This package provides utilities for managing DNF repositories.
+  
+
 
 # Mount Drives
 
