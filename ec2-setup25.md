@@ -11,6 +11,7 @@
   ssh -i ${ec_pem} ec2-user@${ec_ip}
   ```
   - OperatingSystem
+    - sudo dnf install emacs
     - sudo dnf update -y
     - sudo dnf -y install dnf-plugins-core # This package provides utilities for managing DNF repositories.
 ## VSCode
@@ -66,10 +67,11 @@ Home Directories are listed below
 # Github
 
   - sudo dnf install git
+    - git config --global user.name "Your Name"
+    - git config --global user.email "your.email@example.com"
+    - git config --global --add --bool push.autoSetupRemote true
+  - cd ~/.ssh
   - ssh-keygen -t ed25519
-  - git config --global user.name "Your Name"
-  - git config --global user.email "your.email@example.com"
-  - ~/.ssh/
   - ~/.ssh/config
   ```
   Host github.com
