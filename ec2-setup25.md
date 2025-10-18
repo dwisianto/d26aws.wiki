@@ -72,6 +72,7 @@ Home Directories are listed below
     - git config --global --add --bool push.autoSetupRemote true
   - cd ~/.ssh
   - ssh-keygen -t ed25519
+  - chmod 400 ~/.ssh/config
   - ~/.ssh/config
   ```
   Host github.com
