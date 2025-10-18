@@ -33,12 +33,12 @@
     sudo mkfs -t ext4 /dev/sdf  
     sudo blkid /dev/sdf # get the UUID
     # etc/fstab
-    UUID=<your_volume_UUID> /work26 xfs defaults,nofail 0 0
+    UUID=<your_volume_UUID> /work26 ext4 defaults,nofail 0 0
     sudo mount -a
   ```
   - Change permissions 
   ```
-  chown -R ec2-user:ec2-user /kode
+  chown -R ec2-user:ec2-user /work26
   ```
 
 ## Home Directories
