@@ -101,6 +101,7 @@ Home Directories are listed below
   ```
   wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
   ```
+    - Accept The Term of Service 
     - conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/main
     - conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/r  
 - /work26/acd_
