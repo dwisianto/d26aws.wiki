@@ -21,11 +21,6 @@
   User ec2-user
   IdentityFile ~/.aws25/ones251015.pem
   ```
-  - Workspaces: /kode/k25/
-  ```
-  /kode/k25/
-  ```
-  - VSNote
   
 
 
@@ -34,11 +29,11 @@
   - Ext4 Format
   ```
     lsblk
-    sudo mkfs -t ext4 /dev/sdc  
-    sudo mkdir /kode # use either 'work' or 'kode'
-    sudo blkid /dev/sdc # get the UUID
+    sudo mkdir /work26
+    sudo mkfs -t ext4 /dev/sdf  
+    sudo blkid /dev/sdf # get the UUID
     # etc/fstab
-    UUID=<your_volume_UUID> /kode xfs defaults,nofail 0 0
+    UUID=<your_volume_UUID> /work26 xfs defaults,nofail 0 0
     sudo mount -a
   ```
   - Change permissions 
@@ -58,6 +53,11 @@ Home Directories are listed below
 - VSCode
   - VSNotes
     -   "vsnotes.defaultNotePath": "~/.bash25/note25vsn",
+  - Workspaces: /kode/k25/
+  ```
+  /kode/k25/
+  ```
+  - VSNote
 - Shortcuts
     - ~/d
     - ~/db
