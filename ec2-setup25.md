@@ -94,17 +94,20 @@ Home Directories are listed below
 
 # Pi
 
-- Conda
+### Conda
+
   -  Install in the /kode directory Miniconda3-latest-Linux-x86_64.sh
   ```
   wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
   ```
-  - /kode/k25/acd25
+  - /work26/acd_
+    - acd
+    - acd_jpy
+    - acd_
     - ~/.condarc
     ```
-    ~/.condarc
     conda config --set auto_update_conda False
-    conda config --set auto_activate_base false
+    conda config --set auto_activate_base False
     ```
 
 ### Jupyter
