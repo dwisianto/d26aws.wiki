@@ -1,4 +1,4 @@
-# [Aws](https://aws.amazon.com/
+# [aws](https://aws.amazon.com/)
 
 - d26aws
 
