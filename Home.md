@@ -49,5 +49,7 @@ To illustrate the unified potential of System 1 and System 2, I showcased a work
 I concluded by defining the key ingredients for this "agentic future" as multi-step reasoning, agent workflows, synthetic data, and personalization. This merging of capabilities represents the next phase of AI development and the most significant future investment opportunity.
 ```
 
+### 2025-10--21
 
+- [django-keel](https://github.com/CuriousLearner/django-keel)
 
