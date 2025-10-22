@@ -54,4 +54,5 @@ I concluded by defining the key ingredients for this "agentic future" as multi-s
 ### 2025-10--21
 
 - [django-keel](https://github.com/CuriousLearner/django-keel)
+- [django-cs50](https://www.youtube.com/watch?v=w8q0C-C1js4&t=298s)
 
