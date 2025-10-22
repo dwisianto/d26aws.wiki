@@ -84,6 +84,10 @@
   ```
   cat ~/.sh/id_ed25519.pub
   ```
+  - The authorized_keys will be updated after cloning from the git 
+  ```
+  cat  ~/.ssh/authorized_keys  
+  ```
 
 ## Home Directories
 
