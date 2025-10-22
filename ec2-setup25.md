@@ -25,9 +25,10 @@
   - ToDo: Moving ~/.aws25 to ~/.ssh/ec25/eastXX
 
 ### Extensions
-
-  - vsnotes
-  - python 
+  
+- python 
+- vsnotes  
+- bookmarks - alefragnani.Bookmarks
 
 
 # Mount Drives
