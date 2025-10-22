@@ -4,16 +4,17 @@
 # EC2
 
 - [ec2-setup25](ec2-setup25) - [ec25-app-jango](ec25-app-jango) 
-- ec26-setup  - [ec2-setup26-conda](ec2-setup26-conda) - [ec2-setup26-docker](ec2-setup26-docker) - ec26-app 
+- ec26-setup  - [ec2-setup26-conda](ec2-setup26-conda) - [ec2-setup26-docker](ec2-setup26-docker) 
 - ec2-cs50 -  [3-jango](https://www.youtube.com/watch?v=x5trGVMKTdY)
 [4-database](https://www.youtube.com/watch?v=YzP164YANAU) [5-javascript](https://www.youtube.com/watch?v=x5trGVMKTdY)
+- ec2-app6 - ec2-app6-systemd - ec2-app6-systemd 
 
 # Bedrock
 
+- Embedding
 - 10/14 [Embedding](https://www.youtube.com/watch?v=HaUe2AN210g) - [Embedding-gh](https://github.com/debnsuma/fcc-ai-engineering-aws)
 - 10/15 KnowledgeBase 
 - Knowledge-Base
-- Embedding
 - Flow
 
 # Agent
