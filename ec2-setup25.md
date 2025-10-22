@@ -27,9 +27,11 @@
 
 # Mount Drives
 
+### Formatting
+
   - Ext4 Format
   ```
-    lsblk
+    sudo lsblk
     sudo mkdir /work26
     sudo mkfs -t ext4 /dev/sdf  
     sudo blkid /dev/sdf # get the UUID
@@ -37,10 +39,26 @@
     UUID=<your_volume_UUID> /work26 ext4 defaults,nofail 0 0
     sudo mount -a
   ```
+
+
+### Attaching
+
+  ```
+    sudo lsblk
+    sudo mkdir /work26
+    # etc/fstab
+    UUID=<your_volume_UUID> /work26 ext4 defaults,nofail 0 0
+    sudo mount -a
+  ```
+
+
+### Permission
   - Change permissions 
   ```
   chown -R ec2-user:ec2-user /work26
   ```
+
+
 
 ## Home Directories
 
