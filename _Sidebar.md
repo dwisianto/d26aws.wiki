@@ -5,8 +5,8 @@
 
 - [ec2-setup25](ec2-setup25) - [ec25-app-jango](ec25-app-jango) 
 - ec26-setup  - [ec2-setup26-conda](ec2-setup26-conda) - [ec2-setup26-docker](ec2-setup26-docker) - ec26-app 
-- ec2-cs50
-[4](https://www.youtube.com/watch?v=YzP164YANAU) [5-javascript](https://www.youtube.com/watch?v=x5trGVMKTdY)
+- ec2-cs50 -  [3-jango](https://www.youtube.com/watch?v=x5trGVMKTdY)
+[4-database](https://www.youtube.com/watch?v=YzP164YANAU) [5-javascript](https://www.youtube.com/watch?v=x5trGVMKTdY)
 
 # Bedrock
 
