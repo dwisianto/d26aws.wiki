@@ -115,7 +115,7 @@ Home Directories are listed below
 
 ### Conda
 
-  -  Install in the /kode directory Miniconda3-latest-Linux-x86_64.sh
+  -  Install **Miniconda3-latest-Linux-x86_64.sh** in the **/workYY** directory
   ```
   wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
   ```
@@ -131,6 +131,10 @@ Home Directories are listed below
     conda config --set auto_update_conda False
     conda config --set auto_activate_base False
     ```
+
+#### Locations
+
+- ln -s /workYY/dots/bashYYrc ~/.bashYY.d
 
 ### Jupyter
 
