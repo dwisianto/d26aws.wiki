@@ -69,14 +69,21 @@
     - git config --global --add --bool push.autoSetupRemote true
   - cd ~/.ssh
   - ssh-keygen -t ed25519
-  - chmod 400 ~/.ssh/config
-  - ~/.ssh/config
+  - SSH Configuration File
+  ```
+  touch ~/.ssh/config
+  chmod 400 ~/.ssh/config
+  ```
+  - Edit the **~/.ssh/config** as follows.
   ```
   Host github.com
      User git     
      IdentityFile ~/.ssh/id_ed25519_mine
   ```
-
+  - Copy the public key to the github settings
+  ```
+  cat ~/.sh/id_ed25519.pub
+  ```
 
 ## Home Directories
 
