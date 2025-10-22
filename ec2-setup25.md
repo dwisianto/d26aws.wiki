@@ -3,7 +3,7 @@
 
 ## Dot Aws
   - ~/.aws25/ec2/east1/
-  - ~/.aws25/ec25/east1/ones251020
+  - ~/.aws25/ec25/east1/zerosYYMMDD
   ```
   ec_ip=xx.xx.xx.xxx
   ec_pem=yyy.pem
@@ -17,12 +17,12 @@
 ## VSCode
   - SSH from a client home directory **~/.ssh/config**
   ```
-  Host ones251020
-  HostName xx.xx.xx.xxx
+  Host onesYYMMDD
   User ec2-user
-  IdentityFile ~/.aws25/ones251015.pem
+  HostName xx.xx.xx.xxx
+  IdentityFile ~/.aws25/onesYYMMDD.pem
   ```
-  
+  - ToDo: Moving ~/.aws25 to ~/.ssh/ec25/eastXX
 
 
 # Mount Drives
