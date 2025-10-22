@@ -3,9 +3,8 @@
 
 # EC2
 
-- [ec2-setup25](ec2-setup25) - [ec25-app-jango](ec25-app-jango)
-- ec26-setup - ec26-app 
-
+- [ec2-setup25](ec2-setup25) - [ec25-app-jango](ec25-app-jango) 
+- ec26-setup - ec26-app - [ec2-setup26-conda](ec25-conda) - [ec2-setup26-docker](ec26-setup26-docker)
 
 
 # Bedrock
