@@ -58,17 +58,38 @@
   chown -R ec2-user:ec2-user /work26
   ```
 
+# Github
+
+  - sudo dnf install git
+  ```
+  sudo dnf install git
+  ```
+    - git config --global user.name "zeros"
+    - git config --global user.email "zeros@mail.com"
+    - git config --global --add --bool push.autoSetupRemote true
+  - cd ~/.ssh
+  - ssh-keygen -t ed25519
+  - chmod 400 ~/.ssh/config
+  - ~/.ssh/config
+  ```
+  Host github.com
+     User git     
+     IdentityFile ~/.ssh/id_ed25519_mine
+  ```
 
 
 ## Home Directories
 
+- ln -s /work26/dots/bash25rc ~/.bash25.d
 Home Directories are listed below
+```
     - ~/.ssh
     - ~/.aws/
     - ~/.bashrc
     - ~/.bashrc.d/
     - ~/.bash25
     - ~/.bash26
+```
 - VSCode
   - VSNotes
     -   "vsnotes.defaultNotePath": "~/.bash25/note25vsn",
@@ -82,21 +103,7 @@ Home Directories are listed below
     - ~/db
 
 
-# Github
 
-  - sudo dnf install git
-    - git config --global user.name "Your Name"
-    - git config --global user.email "your.email@example.com"
-    - git config --global --add --bool push.autoSetupRemote true
-  - cd ~/.ssh
-  - ssh-keygen -t ed25519
-  - chmod 400 ~/.ssh/config
-  - ~/.ssh/config
-  ```
-  Host github.com
-     User git     
-     IdentityFile ~/.ssh/id_ed25519_mine
-  ```
 
 # AWS
 
