@@ -1,5 +1,13 @@
 
 
+```
+- /etc/systemd/system
+- systemctl daemon-reload
+- systemctl enable name
+systemctl start name
+systemctl stop name
+```
+
 ### ~/.bashYY.d.sys/djYYYY.service.sh
 
 ```
