@@ -56,4 +56,4 @@ I concluded by defining the key ingredients for this "agentic future" as multi-s
 - [django-keel](https://github.com/CuriousLearner/django-keel)
 - [django-cs50](https://www.youtube.com/watch?v=w8q0C-C1js4&t=298s)
 - [dango-migrate](https://www.youtube.com/watch?v=5ErDx3oi1lI)
-
+- [django-htmx-alpine](https://www.youtube.com/watch?v=PVj4kNYapME)
