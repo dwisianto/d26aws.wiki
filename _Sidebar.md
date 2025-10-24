@@ -7,7 +7,7 @@
 - ec26-setup  - [ec2-setup26-conda](ec2-setup26-conda) - [ec2-setup26-docker](ec2-setup26-docker) 
 - ec2-cs50 -  [3-jango](https://www.youtube.com/watch?v=x5trGVMKTdY)
 [4-database](https://www.youtube.com/watch?v=YzP164YANAU) [5-javascript](https://www.youtube.com/watch?v=x5trGVMKTdY)
-- ec2-app6 - ec2-app6-systemd - ec2-app6-systemd 
+- ec2-app6 - ec2-app6-docker - [ec2-app6-systemd](ec2-app6-systemd)  
 
 # Bedrock
 
