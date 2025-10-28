@@ -10,6 +10,7 @@
 - ec2-app6 - ec2-app6-docker - [ec2-app6-systemd](ec2-app6-systemd)  
 [ec2-route53a](https://www.youtube.com/watch?v=JRZiQFVWpi8)
 [ec2-https](https://www.reddit.com/r/aws/comments/nf3ac6/add_https_to_api_that_is_hosted_in_ec2/)
+[ec2-https2](https://www.youtube.com/watch?v=3j33lNzMZlM)
 [ec2-ssl-jango](https://www.hackerone.com/blog/implementing-and-auditing-https-django-best-practices)
 [ec2-load-balancer](https://www.youtube.com/watch?v=ZGGpEwThhrM)
 
