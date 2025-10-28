@@ -9,6 +9,7 @@
 [4-database](https://www.youtube.com/watch?v=YzP164YANAU) [5-javascript](https://www.youtube.com/watch?v=x5trGVMKTdY)
 - ec2-app6 - ec2-app6-docker - [ec2-app6-systemd](ec2-app6-systemd)  
 [ec2-route53a](https://www.youtube.com/watch?v=JRZiQFVWpi8)
+[ec2-https](https://www.reddit.com/r/aws/comments/nf3ac6/add_https_to_api_that_is_hosted_in_ec2/)
 
 # Bedrock
 
