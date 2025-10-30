@@ -184,18 +184,17 @@ Home Directories are listed below
   - sudo systemctl enable docker
   - sudo systemctl start docker
 
-# Apps
-
-## Django
-  - https://djangopackages.org/grids/g/file-managers/
-
-## FastAPI
-  - https://github.com/marciovrl/fastapi
  
 
 # Swapfile
-[ec2swap.pdf](https://github.com/user-attachments/files/23237452/ec2swap.pdf)
+
+- [ec2-memory-swap-file](https://repost.aws/knowledge-center/ec2-memory-swap-file)
+- [ec2swap.pdf](https://github.com/user-attachments/files/23237452/ec2swap.pdf)
 
 
+# Apps
+
+  - https://djangopackages.org/grids/g/file-managers/
+  - https://github.com/marciovrl/fastapi
 
 
