@@ -190,7 +190,7 @@ Home Directories are listed below
 
 - [ec2-memory-swap-file](https://repost.aws/knowledge-center/ec2-memory-swap-file)
 - [ec2swap.pdf](https://github.com/user-attachments/files/23237452/ec2swap.pdf)
-
+- [swap2](https://stackoverflow.com/questions/39791117/creating-a-swap-partition-in-aws-ec2)
 
 # Apps
 
