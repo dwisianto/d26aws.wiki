@@ -192,6 +192,24 @@ Home Directories are listed below
 - [ec2swap.pdf](https://github.com/user-attachments/files/23237452/ec2swap.pdf)
 - [swap2](https://stackoverflow.com/questions/39791117/creating-a-swap-partition-in-aws-ec2)
 
+### Swapfile
+
+```
+sudo dd if=/dev/zero of=/swapfile bs=1M count=2048
+sudo mkswap /swapfile
+sudo swapon /swapfile
+```
+
+### Swap partition
+
+```
+sudo dd if=/dev/zero of=/var/swapfile bs=1M count=2048 &&
+sudo chmod 600 /var/swapfile &&
+sudo mkswap /var/swapfile &&
+echo /var/swapfile none swap defaults 0 0 | sudo tee -a /etc/fstab &&
+sudo swapon -a
+```
+
 # Apps
 
   - https://djangopackages.org/grids/g/file-managers/
