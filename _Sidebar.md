@@ -4,7 +4,7 @@
 # EC2
 
 - [ec2-setup25](ec2-setup25) - [ec25-app-jango](ec25-app-jango) 
-- ec26-setup  --- [ec2-swapfile](https://repost.aws/knowledge-center/ec2-memory-swap-file) - [ec2-setup26-conda](ec2-setup26-conda) - [ec2-setup26-docker](ec2-setup26-docker) 
+- ec26-setup26  --- [ec2-swapfile](https://repost.aws/knowledge-center/ec2-memory-swap-file) - [ec2-setup26-conda](ec2-setup26-conda) - [ec2-setup26-docker](ec2-setup26-docker) 
 
 - ec2-cs50 -  [3-jango](https://www.youtube.com/watch?v=x5trGVMKTdY)
 [4-database](https://www.youtube.com/watch?v=YzP164YANAU) [5-javascript](https://www.youtube.com/watch?v=x5trGVMKTdY)
