@@ -193,3 +193,9 @@ Home Directories are listed below
   - https://github.com/marciovrl/fastapi
  
 
+# Swapfile
+[ec2swap.pdf](https://github.com/user-attachments/files/23237452/ec2swap.pdf)
+
+
+
+
