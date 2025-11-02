@@ -45,15 +45,26 @@ ec(){
 ## From Exisiting volume
 
 - Device Name is /dev/sdf
+  ```
+  $ sudo blkid /dev/sdf 
+  $ sudo lsblk
+  ```
 - work262
   ```
   mkdir /work262
-  chown -R ec2-user:ec2-user /work262
-  mount -a
+  
   ```  
+- Edit the **/etc/fstab**
+  ```
+    # etc/fstab
+    UUID=<your_volume_UUID> /work262 ext4 defaults,nofail 0 0
+    ```
+- sudo mount -a  
+  ```
+  sudo chown -R ec2-user:ec2-user /work262
+  ```
 
-
-## From Stract
+## From scratch
 
 ### Formatting
 
