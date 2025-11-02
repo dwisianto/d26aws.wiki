@@ -2,13 +2,21 @@
 # Setup
 
 ## Dot Aws
+  - ~/.aws25/ec25/east2/zerosYYMMDD
   - ~/.aws25/ec2/east1/
   - ~/.aws25/ec25/east1/zerosYYMMDD
   ```
-  ec_ip=xx.xx.xx.xxx
-  ec_pem=yyy.pem
-  chmod 400 ${ec_pem}
-  ssh -i ${ec_pem} ec2-user@${ec_ip}
+ec_ip=ABC 
+ec_ip=XYZ
+ec_pem_loc=`pwd`
+ec_pem=ones251015.pem
+chmod 400 ${ec_pem_loc}/${ec_pem}
+ec_x="ssh -i ${ec_pem_loc}/${ec_pem} ec2-user@${ec_ip}"
+ec__(){ x=ec_x && eval ${!x} ; }
+ec_(){ x=ec_x && echo ${!x} ; } 
+ec(){
+    x=ec_x && echo ${!x}
+}
   ```
   - OperatingSystem
     - sudo dnf install emacs
