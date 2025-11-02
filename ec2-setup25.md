@@ -41,6 +41,20 @@ ec(){
 
 # Mount Drives
 
+
+## From Exisiting volume
+
+- Device Name is /dev/sdf
+- work262
+  ```
+  mkdir /work262
+  chown -R ec2-user:ec2-user /work262
+  mount -a
+  ```  
+
+
+## From Stract
+
 ### Formatting
 
   - Ext4 Format
