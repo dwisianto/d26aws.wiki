@@ -1,6 +1,4 @@
 
-
-
 # EC2
 
 - [ec2-setup25](ec2-setup25) - [ec25-app-jango](ec25-app-jango) 
@@ -15,6 +13,10 @@
 
 [ec2-jango-survey3](https://github.com/irfanpule/django-form-surveys)
 
+
+# Ec26
+
+- [ec2-ipv6-a](https://www.youtube.com/watch?v=afq8xD8mdDM)
 
 # Bedrock
 
