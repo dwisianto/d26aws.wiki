@@ -16,6 +16,7 @@
 
 # Ec26
 
+- [ec2-efs](https://www.youtube.com/watch?v=FBHhdkEQuTE)
 - [ec2-ipv6-a](https://www.youtube.com/watch?v=afq8xD8mdDM)
 
 # Bedrock
