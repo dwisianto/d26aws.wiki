@@ -14,7 +14,13 @@ sudo dnf install amazon-efs-utils
    1. create EFS SecurityGroup 
 
 
-## Youtube1
+## Cross Region
+
+```
+work26> sudo emacs -nw /etc/amazon/efs/efs-utils.conf
+ work26> echo "EFS.IP.27.112 fs-1234.efs.us-east-2.amazonaws.com:" | sudo tee -a /etc/hosts
+EFS.IP.27.112 fs-1234.efs.us-east-2.amazonaws.com:
+```
 
 
 ## Youtube2
