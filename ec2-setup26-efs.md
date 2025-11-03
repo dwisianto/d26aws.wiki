@@ -21,8 +21,11 @@ work26> sudo emacs -nw /etc/amazon/efs/efs-utils.conf
  work26> echo "EFS.IP.27.112 fs-1234.efs.us-east-2.amazonaws.com:" | sudo tee -a /etc/hosts
 EFS.IP.27.112 fs-1234.efs.us-east-2.amazonaws.com:
 ```
-
-
+Manual Mounting
+```
+sudo mount -t efs -o tls fs-0446569166155e5a6.efs.us-east-2.amazonaws.com:/ /efs
+```
+Edit the ***/etc/fstab**
 ## Youtube2
 
 
