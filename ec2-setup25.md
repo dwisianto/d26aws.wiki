@@ -217,7 +217,7 @@ Home Directories are listed below
   export AWS_
   ```
 
-# Pi
+## Pi
 
 ### Conda
 
@@ -260,19 +260,23 @@ Home Directories are listed below
   ```
 
 
-# Docker
-
-  - sudo dnf install -y docker
-  - sudo systemctl enable docker
-  - sudo systemctl start docker
 
  
 
 
 
-# Apps
+
+# Etc
+
+### Apps
 
   - https://djangopackages.org/grids/g/file-managers/
   - https://github.com/marciovrl/fastapi
 
+### Elastic IP
+### LoadBalancer
+### Docker
 
+  - sudo dnf install -y docker
+  - sudo systemctl enable docker
+  - sudo systemctl start docker
