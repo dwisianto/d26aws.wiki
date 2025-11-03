@@ -1,4 +1,11 @@
 
+# Bedrock
+
+- 11/05 [KnowledgeBase](https://www.youtube.com/watch?v=DyHNjRc-03A)
+- 10/14 [Embedding](https://www.youtube.com/watch?v=HaUe2AN210g) - [Embedding-gh](https://github.com/debnsuma/fcc-ai-engineering-aws)
+- Knowledge-Base
+- Flow
+
 # EC2
 
 - [ec2-setup25](ec2-setup25) - [ec25-app-jango](ec25-app-jango) 
@@ -20,13 +27,6 @@
 
 - [ec2-ipv6-a](https://www.youtube.com/watch?v=afq8xD8mdDM)
 
-# Bedrock
-
-- Embedding
-- 10/14 [Embedding](https://www.youtube.com/watch?v=HaUe2AN210g) - [Embedding-gh](https://github.com/debnsuma/fcc-ai-engineering-aws)
-- 10/15 KnowledgeBase 
-- Knowledge-Base
-- Flow
 
 # Agent
   - Strands
