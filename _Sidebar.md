@@ -16,7 +16,7 @@
 # Ec26
 
 - ec26-setup26  --- [ec2-swapfile](https://repost.aws/knowledge-center/ec2-memory-swap-file) - [ec2-setup26-conda](ec2-setup26-conda) - [ec2-setup26-docker](ec2-setup26-docker) 
-- [ec2-efs-yt](ec2-setup26-efs) --- [ec2-efs-yt](https://www.youtube.com/watch?v=FBHhdkEQuTE)
+- [ec2-setup26-efs](ec2-setup26-efs) --- [ec2-efs-yt](https://www.youtube.com/watch?v=FBHhdkEQuTE)
 - [ec2-ipv6-a](https://www.youtube.com/watch?v=afq8xD8mdDM)
 
 # Bedrock
