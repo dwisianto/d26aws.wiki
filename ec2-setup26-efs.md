@@ -5,7 +5,11 @@
   1. [e5](https://www.youtube.com/watch?v=FBHhdkEQuTE)
   1. [efs4](https://www.youtube.com/watch?v=GG8PAAOUGBg)
   1. [efs3](https://www.youtube.com/watch?v=BILHiDG72CA)
-1. sudo yum -y install amazon-efs-util
+1. Installation
+```
+sudo yum -y install amazon-efs-util
+sudo dnf install amazon-efs-utils 
+```
 1. Create EFS
    1. create EFS SecurityGroup 
 
