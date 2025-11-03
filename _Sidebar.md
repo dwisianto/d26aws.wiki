@@ -2,7 +2,6 @@
 # EC2
 
 - [ec2-setup25](ec2-setup25) - [ec25-app-jango](ec25-app-jango) 
-- ec26-setup26  --- [ec2-swapfile](https://repost.aws/knowledge-center/ec2-memory-swap-file) - [ec2-setup26-conda](ec2-setup26-conda) - [ec2-setup26-docker](ec2-setup26-docker) 
 
 - ec2-cs50 -  [3-jango](https://www.youtube.com/watch?v=x5trGVMKTdY)
 [4-database](https://www.youtube.com/watch?v=YzP164YANAU) [5-javascript](https://www.youtube.com/watch?v=x5trGVMKTdY)
@@ -16,7 +15,8 @@
 
 # Ec26
 
-- [ec2-efs](https://www.youtube.com/watch?v=FBHhdkEQuTE)
+- ec26-setup26  --- [ec2-swapfile](https://repost.aws/knowledge-center/ec2-memory-swap-file) - [ec2-setup26-conda](ec2-setup26-conda) - [ec2-setup26-docker](ec2-setup26-docker) 
+- [ec2-efs-yt](ec2-setup26-efs) --- [ec2-efs-yt](https://www.youtube.com/watch?v=FBHhdkEQuTE)
 - [ec2-ipv6-a](https://www.youtube.com/watch?v=afq8xD8mdDM)
 
 # Bedrock
