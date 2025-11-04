@@ -1,6 +1,7 @@
 
 # Bedrock
 
+- [ec262_1104](http://3.21.59.188:1104)
 - 11/05 [KnowledgeBase](https://www.youtube.com/watch?v=DyHNjRc-03A)
 - 10/14 [Embedding](https://www.youtube.com/watch?v=HaUe2AN210g) - [Embedding-gh](https://github.com/debnsuma/fcc-ai-engineering-aws)
 - Knowledge-Base
