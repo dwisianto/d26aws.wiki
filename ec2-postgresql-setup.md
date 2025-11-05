@@ -27,6 +27,7 @@ Normally the postgres database is not listenin for requests from outside, to ena
 
 ```
 # take a backup of the below file
+sudo wc /var/lib/pgsql/data/postgresql.conf
 sudo cp /var/lib/pgsql/data/postgresql.conf /var/lib/pgsql/data/postgresql.conf.bak
 ```
 
@@ -38,6 +39,7 @@ sudo vi /var/lib/pgsql/data/postgresql.conf
 # press x to delete a character in vi; you will need to press x muliptle times
 # press i to start inserting characters
 listen_addresses = '*'  
+port=5432
 ```
 
 
