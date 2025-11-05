@@ -64,14 +64,14 @@ exit
 
 ##### modify the following file to allow remote connections
 
-```
 sudo vi /var/lib/pgsql/data/pg_hba.conf
-```
 
+```
 # press x  to delete a single character
 # press i to start inserting characters
 #host    all             all             127.0.0.1/32            ident
 host    all             all             0.0.0.0/0           md5 
+```
 
 #### restart the database
 ```
