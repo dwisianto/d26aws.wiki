@@ -6,9 +6,6 @@
 - https://github.com/gaurav157243/aws-projects/blob/main/DBOnEC2/README.MD
 - To download DBeaver application, use this link and follow the installation steps - https://dbeaver.io/download/
 
-
-
-
 #### run the following command to install postgres database
 
 ```
@@ -19,6 +16,7 @@ sudo systemctl start postgresql
 sudo systemctl enable postgresql  
 sudo systemctl status postgresql  
 ```
+
 
 Normally the postgres database is not listenin for requests from outside, to enable that:  
 
