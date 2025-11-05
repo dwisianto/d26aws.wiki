@@ -1,10 +1,13 @@
 
 
-### 2025-11-15
+
+
+### 2025-11-05
 
 - https://www.youtube.com/watch?v=KQ4eIv6h7Sk
 - https://github.com/gaurav157243/aws-projects/blob/main/DBOnEC2/README.MD
 - To download DBeaver application, use this link and follow the installation steps - https://dbeaver.io/download/
+- https://linux.how2shout.com/how-to-install-postgresql-15-amazon-linux-2023/
 
 #### run the following command to install postgres database
 
