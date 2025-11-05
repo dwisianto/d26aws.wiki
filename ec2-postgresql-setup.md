@@ -21,6 +21,8 @@ sudo systemctl status postgresql
 ```
 
 
+
+
 Normally the postgres database is not listenin for requests from outside, to enable that:  
 
 ```
@@ -36,21 +38,33 @@ sudo vi /var/lib/pgsql/data/postgresql.conf
 # press x to delete a character in vi; you will need to press x muliptle times
 # press i to start inserting characters
 listen_addresses = '*'  
+```
 
-# now change the password of the postgres user 
+
+#### now change the password of the postgres user
+
+``` 
 sudo passwd postgres
+```
 
-# Login using Postgres system account-
+##### Login using Postgres system account-
+
+```
 su - postgres
+```
 
-# Now, change the database postgres password
+
+##### Now, change the database postgres password
 psql -c "ALTER USER postgres WITH PASSWORD 'postgres';"
 
-# exit from this user
+##### exit from this user
 exit
 
-# modify the following file to allow remote connections
+##### modify the following file to allow remote connections
+
+```
 sudo vi /var/lib/pgsql/data/pg_hba.conf
+```
 
 # press x  to delete a single character
 # press i to start inserting characters
@@ -58,4 +72,6 @@ sudo vi /var/lib/pgsql/data/pg_hba.conf
 host    all             all             0.0.0.0/0           md5 
 
 #### restart the database
+```
 sudo systemctl restart postgresql
+```
