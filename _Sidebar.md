@@ -1,4 +1,6 @@
 
+- [ec2-postgresl-setup](ec2-postgresql-setup) - [ec2-posgres-pgvector](ec2-postgresql-pgvector]
+
 # Bedrock
 
 
