@@ -7,21 +7,27 @@
 - To download DBeaver application, use this link and follow the installation steps - https://dbeaver.io/download/
 
 
-```
 
-# run the following command to install postgres database
+
+#### run the following command to install postgres database
+
+```
 sudo dnf update  
 sudo dnf install -y postgresql15.x86_64 postgresql15-server  
 sudo postgresql-setup --initdb  
 sudo systemctl start postgresql  
 sudo systemctl enable postgresql  
 sudo systemctl status postgresql  
+```
 
 Normally the postgres database is not listenin for requests from outside, to enable that:  
 
+```
 # take a backup of the below file
 sudo cp /var/lib/pgsql/data/postgresql.conf /var/lib/pgsql/data/postgresql.conf.bak
+```
 
+```
 # modify the file to accept connections from anywhere.
 sudo vi /var/lib/pgsql/data/postgresql.conf
 # change the following in the above file
@@ -50,6 +56,5 @@ sudo vi /var/lib/pgsql/data/pg_hba.conf
 #host    all             all             127.0.0.1/32            ident
 host    all             all             0.0.0.0/0           md5 
 
-# restart the database
+#### restart the database
 sudo systemctl restart postgresql
-```
