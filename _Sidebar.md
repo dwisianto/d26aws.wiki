@@ -1,5 +1,5 @@
 
-- [ec2-postgresl-setup](ec2-postgresql-setup) - [user](ec2-postgresql-user) - [ec2-posgres-pgvector](ec2-postgresql-pgvector)
+- [ec2-postgresl-setup](ec2-postgresql-setup) - [user](ec2-postgresql-user) - [pgvector-setup](ec2-postgresql-setup-pgvector) [pgvector-user](ec2-postgresql-setup-pgvector-user)
 
 # Bedrock
 
