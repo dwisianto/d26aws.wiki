@@ -49,7 +49,7 @@ port=5432
 sudo passwd postgres
 ```
 
-##### Login using Postgres system account-
+##### Login using Postgres system account
 
 ```
 su - postgres
