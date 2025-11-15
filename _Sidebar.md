@@ -16,22 +16,25 @@
 # EC2
 
 - [ec2-setup25](ec2-setup25) - [ec25-app-jango](ec25-app-jango) 
-
 - ec2-cs50 -  [3-jango](https://www.youtube.com/watch?v=x5trGVMKTdY)
 [4-database](https://www.youtube.com/watch?v=YzP164YANAU) [5-javascript](https://www.youtube.com/watch?v=x5trGVMKTdY)
 - ec2-app6 - ec2-app6-docker - [ec2-app6-systemd](ec2-app6-systemd)  
 [ec2-route53a](https://www.youtube.com/watch?v=JRZiQFVWpi8)
+---- [ec2-jango-survey3](https://github.com/irfanpule/django-form-surveys)
+---- [ec2-ssl-jango](https://www.hackerone.com/blog/implementing-and-auditing-https-django-best-practices)
 
-[ec2-https3](https://www.youtube.com/watch?v=JQP96EjRM98) --- [ec2-https2](https://www.youtube.com/watch?v=3j33lNzMZlM) ---- [ec2-https](https://www.reddit.com/r/aws/comments/nf3ac6/add_https_to_api_that_is_hosted_in_ec2/) ---- [ec2-ssl-jango](https://www.hackerone.com/blog/implementing-and-auditing-https-django-best-practices) ---- [ec2-load-balancer](https://www.youtube.com/watch?v=ZGGpEwThhrM)
 
-[ec2-jango-survey3](https://github.com/irfanpule/django-form-surveys)
+
 
 
 # Ec26
 
 - ec26-setup26  --- [ec2-swapfile](https://repost.aws/knowledge-center/ec2-memory-swap-file) - [ec2-setup26-conda](ec2-setup26-conda) - [ec2-setup26-docker](ec2-setup26-docker) 
 - [ec2-setup26-efs](ec2-setup26-efs) 
+## Application Load Balancer
+- [ec2-https3](https://www.youtube.com/watch?v=JQP96EjRM98) --- [ec2-https2](https://www.youtube.com/watch?v=3j33lNzMZlM) ---- [ec2-https](https://www.reddit.com/r/aws/comments/nf3ac6/add_https_to_api_that_is_hosted_in_ec2/)  ---- [ec2-load-balancer](https://www.youtube.com/watch?v=ZGGpEwThhrM)
 
+## ToDo
 - [ec2-ipv6-a](https://www.youtube.com/watch?v=afq8xD8mdDM)
 
 
