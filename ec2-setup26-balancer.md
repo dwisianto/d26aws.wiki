@@ -3,8 +3,14 @@
 ```
 sudo yum install -y httpd
 sudo systemctl start httpd
-cd var/www/html
-vi index.html
-```
-```
+sudo nano /var/www/html/index.html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Apache Home Page</title>
+</head>
+<body>
+    <h1>Welcome to My Apache Server!</h1>
+</body>
+</html>
 ```
