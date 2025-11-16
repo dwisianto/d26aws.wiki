@@ -32,7 +32,8 @@
 - ec26-setup26  --- [ec2-swapfile](https://repost.aws/knowledge-center/ec2-memory-swap-file) - [ec2-setup26-conda](ec2-setup26-conda) - [ec2-setup26-docker](ec2-setup26-docker) 
 - [ec2-setup26-efs](ec2-setup26-efs) 
 ## Application Load Balancer
-- [ec2-https3](https://www.youtube.com/watch?v=JQP96EjRM98) --- [ec2-https2](https://www.youtube.com/watch?v=3j33lNzMZlM)  ---- [ec2-https1](https://www.youtube.com/watch?v=ZGGpEwThhrM) ---- [ec2-https](https://www.reddit.com/r/aws/comments/nf3ac6/add_https_to_api_that_is_hosted_in_ec2/) 
+- [ec2-https3](https://www.youtube.com/watch?v=JQP96EjRM98) --- [ec2-https2](https://www.youtube.com/watch?v=3j33lNzMZlM)  ---- [ec2-https1](https://www.youtube.com/watch?v=ZGGpEwThhrM) ---- [ec2-https0](https://www.reddit.com/r/aws/comments/nf3ac6/add_https_to_api_that_is_hosted_in_ec2/) 
+---- [ec2-setup26-balancer](ec2-setup26-balancer) 
 
 ## ToDo
 - [ec2-ipv6-a](https://www.youtube.com/watch?v=afq8xD8mdDM)
