@@ -1,8 +1,6 @@
 # [aws](https://aws.amazon.com/)
 
-- d26aws
-
-
+## d26aws
 - [repost](https://repost.aws/)
 - Iam
 - S3
@@ -15,7 +13,9 @@
     - [Embedding](https://www.youtube.com/watch?v=HaUe2AN210g) - [Embedding-gh](https://github.com/debnsuma/fcc-ai-engineering-aws)
   - AgentCore
   - [bedrock-api-cross-account-access](https://repost.aws/knowledge-center/bedrock-api-cross-account-access)[bedrock-api-cross-account-access](https://repost.aws/knowledge-center/bedrock-api-cross-account-access) - [multiple-accounts](https://www.youtube.com/watch?v=K_mNRugJZmE)
-  - 
+  - uv
+    - curl -LsSf https://astral.sh/uv/install.sh | sh
+
 
 ### 2025-10-14
 
