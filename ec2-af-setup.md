@@ -10,11 +10,9 @@ pip install pandas
 ```
 
 
-```
-
-```
 
 ## References
 
+- [AirflowSystemd.pdf](https://github.com/user-attachments/files/23689314/AirflowSystemd.pdf)
 - https://baotdvi.wordpress.com/2024/06/27/run-apache-airflow-with-systemd/
 - https://airflow.apache.org/docs/apache-airflow/stable/start.html
