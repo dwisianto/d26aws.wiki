@@ -19,7 +19,8 @@ pip install pandas
 
 ## References
 
-- EC2 ---- [PostGres16](https://www.youtube.com/watch?v=Axzfgx0bzMs) ---- [Postgres17](https://www.youtube.com/watch?v=nVIX2cAvCMY)
+- SQLite ---- [af-sqlite1](https://www.youtube.com/watch?v=UyZXhEJAONs)
+- PostGres ---- [PostGres16](https://www.youtube.com/watch?v=Axzfgx0bzMs) ---- [Postgres17](https://www.youtube.com/watch?v=nVIX2cAvCMY)
 ---- [mutliple]([postgresql_multiple.pdf](https://github.com/user-attachments/files/23690295/postgresql_multiple.pdf)
 
 
