@@ -2,6 +2,16 @@
 ## Setup
 
 ```
+AIRFLOW_VERSION=2.9.2
+PYTHON_VERSION=3.12
+CONSTRAINT_URL="https://raw.githubusercontent.com/apache/airflow/constraints-${AIRFLOW_VERSION}/constraints-${PYTHON_VERSION}.txt"
+pip install "apache-airflow[celery,async,postgres,kubernetes]==${AIRFLOW_VERSION}" --constraint "${CONSTRAINT_URL}"
+pip install pandas
+```
+
+
+```
+
 ```
 
 ## References
