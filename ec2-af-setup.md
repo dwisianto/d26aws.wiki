@@ -13,8 +13,9 @@ pip install pandas
 
 ## References
 
-- EC2 ---- [PostGres16](https://www.youtube.com/watch?v=Axzfgx0bzMs)
-[Postgres17](https://www.youtube.com/watch?v=nVIX2cAvCMY)
+- EC2 ---- [PostGres16](https://www.youtube.com/watch?v=Axzfgx0bzMs) ---- [Postgres17](https://www.youtube.com/watch?v=nVIX2cAvCMY)
+---- [mutliple]([postgresql_multiple.pdf](https://github.com/user-attachments/files/23690295/postgresql_multiple.pdf)
+
 
 - [AirflowSystemd.pdf](https://github.com/user-attachments/files/23689314/AirflowSystemd.pdf)
 - https://baotdvi.wordpress.com/2024/06/27/run-apache-airflow-with-systemd/
