@@ -1,7 +1,11 @@
 
+# AirFlow
+
+- [ec2-af-setup](ec2-af-setup) ---- [af_systemd2](https://baotdvi.wordpress.com/2024/06/27/run-apache-airflow-with-systemd/) ---- [af_setup1](https://airflow.apache.org/docs/apache-airflow/stable/start.html)
+
 # PostGres
 - [ec2-postgresl-setup](ec2-postgresql-setup) -- [user](ec2-postgresql-user) ---- [pgvector-setup](ec2-postgresql-setup-pgvector) -- [pgvector-user](ec2-postgresql-setup-pgvector-user)
-- 
+
 
 # Bedrock
 
