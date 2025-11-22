@@ -1,4 +1,10 @@
 
+
+## Docker
+
+- docker run -it --memory=512m --memory-swap=1g ubuntu
+- 
+
 ## Setup
 
 ```
