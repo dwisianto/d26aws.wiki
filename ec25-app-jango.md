@@ -4,6 +4,13 @@
 - Conda create an environment
 - Pip install requirements
 - 
+```
+   #ALLOWED_HOSTS = os.getenv('DJANGO_ALLOWED_HOSTS', 'localhost,127.0.0.1').split(',')
+    ALLOWED_HOSTS=["*"]
+    # Add other trusted origins with their scheme (http/https)
+    CSRF_TRUSTED_ORIGINS = ['https://survey.byteones.click','https://zeros.byteones.click']
+    SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
+```
 
 ## References
 
